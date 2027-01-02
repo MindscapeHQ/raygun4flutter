@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 3.7.3
+
+- Refresh the contributor lockfile with build_runner 2.17.2, http 1.7.0,
+  path_provider 2.1.7, and uuid 4.7.0.
+- Update GitHub Actions used for builds, PR checks, and security reporting.
+- Maintenance-only release; no library behavior, dependency constraints, or
+  supported SDK requirements have changed.
+
 ## 3.7.2
 
 - chore(deps): refresh Flutter dependency lockfiles (#355) (2026-11-24)
